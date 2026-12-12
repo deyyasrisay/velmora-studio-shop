@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-12-12T11:10:37.481Z",
+  "base": "https://velmora-studio-shop.vercel.app",
+  "sourceChecks": [
+    {
+      "item": "Public live release matches tested local source",
+      "result": "PASS",
+      "detail": "Logged-out HTTP 200 and exact hashes for HTML, app, PWA, CSS, service worker, audio and invoice generator."
+    },
+    {
+      "item": "Live catalog / collections",
+      "result": "PASS",
+      "detail": "145+ products; all twelve seed collections have at least ten products."
+    },
+    {
+      "item": "Live public assets",
+      "result": "PASS",
+      "detail": "Product, fabric poster and web manifest return nonempty HTTP 200."
+    },
+    {
+      "item": "APK download",
+      "result": "PASS",
+      "detail": "Public APK SHA-256 matches signed 1.1.0 release metadata."
+    }
+  ],
+  "liveAuthChecks": [
+    {
+      "item": "Live demo signup/login",
+      "result": "PASS",
+      "detail": "Fictional QA account; HttpOnly session API works through the public Vercel proxy."
+    },
+    {
+      "item": "Live demo order / invoice data",
+      "result": "PASS",
+      "detail": "Server-created human order/invoice IDs and authenticated order history. One clearly marked synthetic QA order was created. No real payment."
+    },
+    {
+      "item": "Live profile field mapping",
+      "result": "PASS",
+      "detail": "Phone, street, city, postal code and country persist in their own named fields."
+    },
+    {
+      "item": "Live logout",
+      "result": "PASS",
+      "detail": "Customer session cleared."
+    }
+  ],
+  "visualMobile": "UNVERIFIED: owner selected automated checks",
+  "vercelDeployment": "dpl_4Awy4YXoX3Nwnywr5PVLHAmdrMkS",
+  "githubPushPerformed": false,
+  "publicVercelProtection": "disabled"
+}

@@ -1,0 +1,25 @@
+const assert=require('node:assert/strict');
+const C=require('../commerce.js');
+const p=C.normalize({id:'jacket',name:'Orbit Jacket',price:100,salePrice:80,stock:12,sizes:['S','M'],colors:[{name:'Ink',hex:'#112233'},{name:'Stone',hex:'#aabbcc'}],image:'test.jpg'});
+const products=[p],coupons=[{code:'TEN',type:'percent',value:10,active:true},{code:'SHIP',type:'shipping',value:0,active:true},{code:'OLD',type:'percent',value:90,active:true,expiry:'2000-01-01'},{code:'OFF',type:'fixed',value:50,active:false}];
+let tests=0;function test(name,fn){fn();console.log('PASS '+name);tests++}
+const cart=[{id:'jacket',size:'M',color:'Ink',qty:2}];
+test('Migration preserves total stock across four variants',()=>{assert.equal(p.stock,12);assert.equal(p.variants.length,4);assert.equal(C.variant(p,'M','Ink').stock,3)});
+test('Totals use sale price, coupon, shipping, rounded 5% demo tax',()=>assert.deepEqual(C.totals(cart,products,coupons,'TEN'),{subtotal:160,discount:16,shipping:12,tax:7.2,total:163.2}));
+test('Express and pickup update totals consistently',()=>{assert.equal(C.totals(cart,products,coupons,'TEN','express').total,173.2);assert.equal(C.totals(cart,products,coupons,'TEN','pickup').total,151.2)});
+test('Free shipping coupon removes express delivery fee',()=>assert.equal(C.totals(cart,products,coupons,'SHIP','express').shipping,0));
+test('Expired and inactive coupons give no discount',()=>{assert.equal(C.totals(cart,products,coupons,'OLD').discount,0);assert.equal(C.totals(cart,products,coupons,'OFF').discount,0)});
+test('Repeated cart rows cannot oversell the same variant',()=>assert.throws(()=>C.validate([...cart,...cart],products),/only 3/));
+test('Invalid sizes, colors, zero and fractional quantities are rejected',()=>{for(const i of [{...cart[0],size:'XXL'},{...cart[0],color:'Pink'},{...cart[0],qty:0},{...cart[0],qty:1.5}])assert.throws(()=>C.validate([i],products))});
+test('Drafts never appear in public products or checkout',()=>{p.status='draft';assert.equal(C.visible(products).length,0);assert.throws(()=>C.validate(cart,products),/no longer/);p.status='published'});
+let order;
+test('Order snapshots item prices and exact checkout totals',()=>{order=C.order(cart,products,coupons,'TEN',{name:'Test Shopper',email:'test@example.test',delivery:'express',payment:'Card demo'});assert.equal(order.total,173.2);assert.equal(order.items[0].price,80);p.salePrice=70;assert.equal(order.items[0].price,80)});
+test('Only the purchased variant is reduced',()=>{C.deduct(order,products);assert.equal(C.variant(p,'M','Ink').stock,1);assert.equal(C.variant(p,'S','Ink').stock,3);assert.equal(p.stock,10)});
+test('Stock is revalidated immediately before order creation',()=>assert.throws(()=>C.order(cart,products,coupons,'TEN',{delivery:'standard'}),/only 1/));
+test('Order and invoice IDs are distinct',()=>assert.notEqual(order.id,order.invoiceId));
+test('No card fields are saved in order records',()=>assert.equal(Object.keys(order).some(k=>/card(number|cvc|cvv)/i.test(k)),false));
+test('Disabling a product sale restores regular price',()=>{p.saleEnabled=false;assert.equal(C.unit(p),100);p.saleEnabled=true;assert.equal(C.unit(p),70)});
+test('Future and expired product sales are inactive',()=>{p.saleStart='2030-06-01';p.saleEnd='2030-06-30';assert.equal(C.isOnSale(p,new Date('2030-05-31T12:00:00').getTime()),false);assert.equal(C.isOnSale(p,new Date('2030-07-01T12:00:00').getTime()),false)});
+test('Product sale is active inside its date window',()=>assert.equal(C.isOnSale(p,new Date('2030-06-15T12:00:00').getTime()),true));
+test('Ending a sale does not change an existing invoice',()=>{p.saleEnabled=false;assert.equal(order.items[0].price,80);assert.equal(order.total,173.2)});
+console.log(`${tests} commerce checks passed.`);

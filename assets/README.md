@@ -1,0 +1,1 @@
+Public media is included directly under public/. Optional media ZIP bundles and their generated manifest are not required by this handover. Run scripts/package-assets.py only if you want to regenerate those optional bundles.

@@ -1,0 +1,11 @@
+import './unpack-assets.mjs';
+import fs from 'node:fs';import path from 'node:path';import zlib from 'node:zlib';
+const files=['index.html','app.js','styles.css','world.css','report.css','reviews.css','realism.css','orbit.css','orbit.js','header-360-fix.css','compatibility.js','compatibility.css','auth.css','world.js','audio.js','commerce.js','invoice-pdf.js','pwa.js','sw.js','manifest.webmanifest'];
+function walk(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const p=dir+'/'+entry.name;if(p.startsWith('public/catalog-real')||p.startsWith('public/editorial')||p.endsWith('VELMORA-Studio-App.zip'))continue;if(entry.isDirectory())walk(p);else files.push(p)}}walk('public');walk('vendor');
+const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.avif':'image/avif','.webmanifest':'application/manifest+json','.apk':'application/vnd.android.package-archive','.zip':'application/zip'};
+const assets={};for(const f of files)assets['/'+f]=[mime[path.extname(f)]||'application/octet-stream',zlib.gzipSync(fs.readFileSync(f),{level:9}).toString('base64')];
+let store=fs.readFileSync('server/store.mjs','utf8').replace(/import .*?;\r?\n/g,'').replace('export async function handleApi','async function handleApi');
+let entry=fs.readFileSync('server/entry.mjs','utf8').replace(/import .*?;\r?\n/g,'');
+const code=fs.readFileSync('commerce.js','utf8')+'\nconst seed='+fs.readFileSync('server/seed.json','utf8')+';\nconst seedReviews='+fs.readFileSync('server/seed-reviews.json','utf8')+';\n'+store+'\nconst assets='+JSON.stringify(assets)+';\n'+entry;
+fs.mkdirSync('dist/server',{recursive:true});fs.mkdirSync('dist/.openai',{recursive:true});fs.writeFileSync('dist/server/index.js',code);fs.copyFileSync('.openai/hosting.json','dist/.openai/hosting.json');fs.cpSync('drizzle','dist/drizzle',{recursive:true});
+console.log(JSON.stringify({workerBytes:Buffer.byteLength(code),gzipBytes:zlib.gzipSync(code).length,assets:files.length}));

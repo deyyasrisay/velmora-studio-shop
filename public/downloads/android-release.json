@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0",
+  "package": "studio.velmora.app",
+  "minAndroid": "8.0",
+  "targetSDK": 35,
+  "universalJavaPackage": true,
+  "requiresCurrentWebView": true,
+  "internetRequired": true,
+  "apk": "VELMORA-Studio-Android.apk",
+  "sha256": "032cadf87d0fddb9f3ed0bfce779b04c3ed9569cc43c25c6ae24ebabace4520a",
+  "size": 20948
+}

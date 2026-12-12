@@ -1,0 +1,3043 @@
+{
+  "mode": "Built-in image_gen",
+  "expandedSheetTemplate": "Photorealistic premium fashion product photography contact sheet. EXACTLY FIVE COLUMNS and FOUR ROWS, 20 equal rectangular portrait panels, no borders, gutters, captions, letters or logos. Overall image portrait 5:6, highest practical resolution. Each row is a DIFFERENT specific product, same product construction and first color across columns 1–4. Columns: 1 front view, 2 back view, 3 laid flat or ghost mannequin, 4 close construction/fabric detail, 5 front view in SECOND COLOR. Consistent warm ivory seamless studio, soft upper-left light, natural shadows, real stitching, nuanced fabric texture. Adult clothes on clothed adult models in columns 1/2/5; child garments on ghost mannequin only, modest safe age-appropriate with no children or bodies; underwear and essentials ONLY tasteful flatlay with no people or body parts. Full garment in each non-macro panel, no cut-off hems. Restrained true catalog photography, no illustration, no metallic sheen. Row specifications from TOP to BOTTOM: ",
+  "originalGalleryTemplate": "Create a premium photorealistic fashion catalog contact sheet, exactly 4 columns by 2 rows equal panels, no gutters or text. Overall landscape 4:3. Each panel is portrait. Warm ivory seamless studio, consistent soft upper-left window lighting, natural shadows, real fabric texture and stitching. Same adult model and same garment construction in every frame. Row one COLOR1, row two COLOR2. Columns: 1 front full garment on model; 2 back three-quarter on same model; 3 garment alone ghost-mannequin or flatlay; 4 close-up fabric and construction. Restrained editorial photography, no illustration, no chrome, no branding, no text. Garment: SPEC. Exact colors: COLOR1 and COLOR2.",
+  "expandedRows": [
+    {
+      "id": "expanded-01",
+      "products": [
+        {
+          "id": "v0101",
+          "name": "Midnight peak-lapel dinner jacket",
+          "collection": "Formal Dress — Men",
+          "story": "Occasion tailoring, from the first invitation to the last dance.",
+          "season": "Occasion / 2026",
+          "category": "Men",
+          "color": "Midnight",
+          "hex": "#202838",
+          "colors": [
+            {
+              "name": "Midnight",
+              "hex": "#202838"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 0,
+          "pi": 0
+        },
+        {
+          "id": "v0102",
+          "name": "Ivory shawl-collar dinner jacket",
+          "collection": "Formal Dress — Men",
+          "story": "Occasion tailoring, from the first invitation to the last dance.",
+          "season": "Occasion / 2026",
+          "category": "Men",
+          "color": "Ivory",
+          "hex": "#e9e2d2",
+          "colors": [
+            {
+              "name": "Ivory",
+              "hex": "#e9e2d2"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 0,
+          "pi": 1
+        },
+        {
+          "id": "v0103",
+          "name": "Charcoal double-breasted wool blazer",
+          "collection": "Formal Dress — Men",
+          "story": "Occasion tailoring, from the first invitation to the last dance.",
+          "season": "Occasion / 2026",
+          "category": "Men",
+          "color": "Charcoal",
+          "hex": "#494746",
+          "colors": [
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 0,
+          "pi": 2
+        },
+        {
+          "id": "v0104",
+          "name": "Navy windowpane wool blazer",
+          "collection": "Formal Dress — Men",
+          "story": "Occasion tailoring, from the first invitation to the last dance.",
+          "season": "Occasion / 2026",
+          "category": "Men",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 0,
+          "pi": 3
+        }
+      ]
+    },
+    {
+      "id": "expanded-02",
+      "products": [
+        {
+          "id": "v0105",
+          "name": "Black satin-stripe evening trousers",
+          "collection": "Formal Dress — Men",
+          "story": "Occasion tailoring, from the first invitation to the last dance.",
+          "season": "Occasion / 2026",
+          "category": "Men",
+          "color": "Black",
+          "hex": "#282624",
+          "colors": [
+            {
+              "name": "Black",
+              "hex": "#282624"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 0,
+          "pi": 4
+        },
+        {
+          "id": "v0106",
+          "name": "Grey Prince of Wales blazer",
+          "collection": "Formal Dress — Men",
+          "story": "Occasion tailoring, from the first invitation to the last dance.",
+          "season": "Occasion / 2026",
+          "category": "Men",
+          "color": "Grey",
+          "hex": "#92908a",
+          "colors": [
+            {
+              "name": "Grey",
+              "hex": "#92908a"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 0,
+          "pi": 5
+        },
+        {
+          "id": "v0107",
+          "name": "Chocolate velvet evening jacket",
+          "collection": "Formal Dress — Men",
+          "story": "Occasion tailoring, from the first invitation to the last dance.",
+          "season": "Occasion / 2026",
+          "category": "Men",
+          "color": "Chocolate",
+          "hex": "#5b4033",
+          "colors": [
+            {
+              "name": "Chocolate",
+              "hex": "#5b4033"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 0,
+          "pi": 6
+        },
+        {
+          "id": "v0108",
+          "name": "Stone linen wedding blazer",
+          "collection": "Formal Dress — Men",
+          "story": "Occasion tailoring, from the first invitation to the last dance.",
+          "season": "Occasion / 2026",
+          "category": "Men",
+          "color": "Stone",
+          "hex": "#b9ad96",
+          "colors": [
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 0,
+          "pi": 7
+        }
+      ]
+    },
+    {
+      "id": "expanded-03",
+      "products": [
+        {
+          "id": "v0109",
+          "name": "Deep burgundy tuxedo jacket",
+          "collection": "Formal Dress — Men",
+          "story": "Occasion tailoring, from the first invitation to the last dance.",
+          "season": "Occasion / 2026",
+          "category": "Men",
+          "color": "Deep",
+          "hex": "#682f3c",
+          "colors": [
+            {
+              "name": "Deep",
+              "hex": "#682f3c"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 0,
+          "pi": 8
+        },
+        {
+          "id": "v0110",
+          "name": "Navy unstructured formal blazer",
+          "collection": "Formal Dress — Men",
+          "story": "Occasion tailoring, from the first invitation to the last dance.",
+          "season": "Occasion / 2026",
+          "category": "Men",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 0,
+          "pi": 9
+        },
+        {
+          "id": "v0201",
+          "name": "Burgundy sleeveless silk midi dress",
+          "collection": "Formal Dress — Women",
+          "story": "Fluid evening silhouettes and precise tailoring for memorable days.",
+          "season": "Occasion / 2026",
+          "category": "Women",
+          "color": "Burgundy",
+          "hex": "#682f3c",
+          "colors": [
+            {
+              "name": "Burgundy",
+              "hex": "#682f3c"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 1,
+          "pi": 0
+        },
+        {
+          "id": "v0202",
+          "name": "Midnight long-sleeve crepe wrap dress",
+          "collection": "Formal Dress — Women",
+          "story": "Fluid evening silhouettes and precise tailoring for memorable days.",
+          "season": "Occasion / 2026",
+          "category": "Women",
+          "color": "Midnight",
+          "hex": "#202838",
+          "colors": [
+            {
+              "name": "Midnight",
+              "hex": "#202838"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 1,
+          "pi": 1
+        }
+      ]
+    },
+    {
+      "id": "expanded-04",
+      "products": [
+        {
+          "id": "v0203",
+          "name": "Emerald high-neck satin maxi dress",
+          "collection": "Formal Dress — Women",
+          "story": "Fluid evening silhouettes and precise tailoring for memorable days.",
+          "season": "Occasion / 2026",
+          "category": "Women",
+          "color": "Emerald",
+          "hex": "#325949",
+          "colors": [
+            {
+              "name": "Emerald",
+              "hex": "#325949"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 1,
+          "pi": 2
+        },
+        {
+          "id": "v0204",
+          "name": "Black tailored jumpsuit with wide legs",
+          "collection": "Formal Dress — Women",
+          "story": "Fluid evening silhouettes and precise tailoring for memorable days.",
+          "season": "Occasion / 2026",
+          "category": "Women",
+          "color": "Black",
+          "hex": "#282624",
+          "colors": [
+            {
+              "name": "Black",
+              "hex": "#282624"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 1,
+          "pi": 3
+        },
+        {
+          "id": "v0205",
+          "name": "Champagne pleated chiffon midi dress",
+          "collection": "Formal Dress — Women",
+          "story": "Fluid evening silhouettes and precise tailoring for memorable days.",
+          "season": "Occasion / 2026",
+          "category": "Women",
+          "color": "Champagne",
+          "hex": "#d7c6a5",
+          "colors": [
+            {
+              "name": "Champagne",
+              "hex": "#d7c6a5"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 1,
+          "pi": 4
+        },
+        {
+          "id": "v0206",
+          "name": "Navy boat-neck column dress",
+          "collection": "Formal Dress — Women",
+          "story": "Fluid evening silhouettes and precise tailoring for memorable days.",
+          "season": "Occasion / 2026",
+          "category": "Women",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 1,
+          "pi": 5
+        }
+      ]
+    },
+    {
+      "id": "expanded-05",
+      "products": [
+        {
+          "id": "v0207",
+          "name": "Rosewood long-sleeve gathered dress",
+          "collection": "Formal Dress — Women",
+          "story": "Fluid evening silhouettes and precise tailoring for memorable days.",
+          "season": "Occasion / 2026",
+          "category": "Women",
+          "color": "Rosewood",
+          "hex": "#976a68",
+          "colors": [
+            {
+              "name": "Rosewood",
+              "hex": "#976a68"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 1,
+          "pi": 6
+        },
+        {
+          "id": "v0208",
+          "name": "Ivory structured peplum blazer",
+          "collection": "Formal Dress — Women",
+          "story": "Fluid evening silhouettes and precise tailoring for memorable days.",
+          "season": "Occasion / 2026",
+          "category": "Women",
+          "color": "Ivory",
+          "hex": "#e9e2d2",
+          "colors": [
+            {
+              "name": "Ivory",
+              "hex": "#e9e2d2"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 1,
+          "pi": 7
+        },
+        {
+          "id": "v0209",
+          "name": "Plum velvet long-sleeve midi dress",
+          "collection": "Formal Dress — Women",
+          "story": "Fluid evening silhouettes and precise tailoring for memorable days.",
+          "season": "Occasion / 2026",
+          "category": "Women",
+          "color": "Plum",
+          "hex": "#624053",
+          "colors": [
+            {
+              "name": "Plum",
+              "hex": "#624053"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 1,
+          "pi": 8
+        },
+        {
+          "id": "v0210",
+          "name": "Chocolate asymmetric draped midi dress",
+          "collection": "Formal Dress — Women",
+          "story": "Fluid evening silhouettes and precise tailoring for memorable days.",
+          "season": "Occasion / 2026",
+          "category": "Women",
+          "color": "Chocolate",
+          "hex": "#5b4033",
+          "colors": [
+            {
+              "name": "Chocolate",
+              "hex": "#5b4033"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 1,
+          "pi": 9
+        }
+      ]
+    },
+    {
+      "id": "expanded-06",
+      "products": [
+        {
+          "id": "v0301",
+          "name": "Cream cable-knit cotton sweater",
+          "collection": "Old Money Style — Men",
+          "story": "Quiet textures, coastal layers, and familiar proportions.",
+          "season": "Resort / 2027",
+          "category": "Men",
+          "color": "Cream",
+          "hex": "#e9dfca",
+          "colors": [
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            },
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 2,
+          "pi": 0
+        },
+        {
+          "id": "v0302",
+          "name": "Navy fine-knit polo sweater",
+          "collection": "Old Money Style — Men",
+          "story": "Quiet textures, coastal layers, and familiar proportions.",
+          "season": "Resort / 2027",
+          "category": "Men",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 2,
+          "pi": 1
+        },
+        {
+          "id": "v0303",
+          "name": "Camel linen herringbone blazer",
+          "collection": "Old Money Style — Men",
+          "story": "Quiet textures, coastal layers, and familiar proportions.",
+          "season": "Resort / 2027",
+          "category": "Men",
+          "color": "Camel",
+          "hex": "#b58e62",
+          "colors": [
+            {
+              "name": "Camel",
+              "hex": "#b58e62"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 2,
+          "pi": 2
+        },
+        {
+          "id": "v0304",
+          "name": "Stone cotton pleated shorts",
+          "collection": "Old Money Style — Men",
+          "story": "Quiet textures, coastal layers, and familiar proportions.",
+          "season": "Resort / 2027",
+          "category": "Men",
+          "color": "Stone",
+          "hex": "#b9ad96",
+          "colors": [
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            },
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 2,
+          "pi": 3
+        }
+      ]
+    },
+    {
+      "id": "expanded-07",
+      "products": [
+        {
+          "id": "v0305",
+          "name": "Chocolate suede-effect overshirt",
+          "collection": "Old Money Style — Men",
+          "story": "Quiet textures, coastal layers, and familiar proportions.",
+          "season": "Resort / 2027",
+          "category": "Men",
+          "color": "Chocolate",
+          "hex": "#5b4033",
+          "colors": [
+            {
+              "name": "Chocolate",
+              "hex": "#5b4033"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 2,
+          "pi": 4
+        },
+        {
+          "id": "v0306",
+          "name": "Ivory cotton cricket sweater",
+          "collection": "Old Money Style — Men",
+          "story": "Quiet textures, coastal layers, and familiar proportions.",
+          "season": "Resort / 2027",
+          "category": "Men",
+          "color": "Ivory",
+          "hex": "#e9e2d2",
+          "colors": [
+            {
+              "name": "Ivory",
+              "hex": "#e9e2d2"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 2,
+          "pi": 5
+        },
+        {
+          "id": "v0307",
+          "name": "Blue striped Oxford shirt",
+          "collection": "Old Money Style — Men",
+          "story": "Quiet textures, coastal layers, and familiar proportions.",
+          "season": "Resort / 2027",
+          "category": "Men",
+          "color": "Blue",
+          "hex": "#7594b0",
+          "colors": [
+            {
+              "name": "Blue",
+              "hex": "#7594b0"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 2,
+          "pi": 6
+        },
+        {
+          "id": "v0308",
+          "name": "Sand linen drawstring trousers",
+          "collection": "Old Money Style — Men",
+          "story": "Quiet textures, coastal layers, and familiar proportions.",
+          "season": "Resort / 2027",
+          "category": "Men",
+          "color": "Sand",
+          "hex": "#c4b496",
+          "colors": [
+            {
+              "name": "Sand",
+              "hex": "#c4b496"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 2,
+          "pi": 7
+        }
+      ]
+    },
+    {
+      "id": "expanded-08",
+      "products": [
+        {
+          "id": "v0309",
+          "name": "Burgundy fine merino cardigan",
+          "collection": "Old Money Style — Men",
+          "story": "Quiet textures, coastal layers, and familiar proportions.",
+          "season": "Resort / 2027",
+          "category": "Men",
+          "color": "Burgundy",
+          "hex": "#682f3c",
+          "colors": [
+            {
+              "name": "Burgundy",
+              "hex": "#682f3c"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 2,
+          "pi": 8
+        },
+        {
+          "id": "v0310",
+          "name": "Navy cotton Harrington jacket",
+          "collection": "Old Money Style — Men",
+          "story": "Quiet textures, coastal layers, and familiar proportions.",
+          "season": "Resort / 2027",
+          "category": "Men",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 2,
+          "pi": 9
+        },
+        {
+          "id": "v0401",
+          "name": "Ivory bouclé collarless jacket",
+          "collection": "Old Money Style — Women",
+          "story": "Soft structure and a measured palette, composed for everyday life.",
+          "season": "Resort / 2027",
+          "category": "Women",
+          "color": "Ivory",
+          "hex": "#e9e2d2",
+          "colors": [
+            {
+              "name": "Ivory",
+              "hex": "#e9e2d2"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 3,
+          "pi": 0
+        },
+        {
+          "id": "v0402",
+          "name": "Navy contrast-trim knit cardigan",
+          "collection": "Old Money Style — Women",
+          "story": "Soft structure and a measured palette, composed for everyday life.",
+          "season": "Resort / 2027",
+          "category": "Women",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 3,
+          "pi": 1
+        }
+      ]
+    },
+    {
+      "id": "expanded-09",
+      "products": [
+        {
+          "id": "v0403",
+          "name": "Camel wool A-line midi skirt",
+          "collection": "Old Money Style — Women",
+          "story": "Soft structure and a measured palette, composed for everyday life.",
+          "season": "Resort / 2027",
+          "category": "Women",
+          "color": "Camel",
+          "hex": "#b58e62",
+          "colors": [
+            {
+              "name": "Camel",
+              "hex": "#b58e62"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 3,
+          "pi": 2
+        },
+        {
+          "id": "v0404",
+          "name": "Cream cotton cable-knit vest",
+          "collection": "Old Money Style — Women",
+          "story": "Soft structure and a measured palette, composed for everyday life.",
+          "season": "Resort / 2027",
+          "category": "Women",
+          "color": "Cream",
+          "hex": "#e9dfca",
+          "colors": [
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 3,
+          "pi": 3
+        },
+        {
+          "id": "v0405",
+          "name": "Chocolate silk tie-neck blouse",
+          "collection": "Old Money Style — Women",
+          "story": "Soft structure and a measured palette, composed for everyday life.",
+          "season": "Resort / 2027",
+          "category": "Women",
+          "color": "Chocolate",
+          "hex": "#5b4033",
+          "colors": [
+            {
+              "name": "Chocolate",
+              "hex": "#5b4033"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 3,
+          "pi": 4
+        },
+        {
+          "id": "v0406",
+          "name": "Stone linen belted midi dress",
+          "collection": "Old Money Style — Women",
+          "story": "Soft structure and a measured palette, composed for everyday life.",
+          "season": "Resort / 2027",
+          "category": "Women",
+          "color": "Stone",
+          "hex": "#b9ad96",
+          "colors": [
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 3,
+          "pi": 5
+        }
+      ]
+    },
+    {
+      "id": "expanded-10",
+      "products": [
+        {
+          "id": "v0407",
+          "name": "Navy pleated tennis-inspired skirt",
+          "collection": "Old Money Style — Women",
+          "story": "Soft structure and a measured palette, composed for everyday life.",
+          "season": "Resort / 2027",
+          "category": "Women",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 3,
+          "pi": 6
+        },
+        {
+          "id": "v0408",
+          "name": "Oat merino turtleneck sweater",
+          "collection": "Old Money Style — Women",
+          "story": "Soft structure and a measured palette, composed for everyday life.",
+          "season": "Resort / 2027",
+          "category": "Women",
+          "color": "Oat",
+          "hex": "#c5b8a2",
+          "colors": [
+            {
+              "name": "Oat",
+              "hex": "#c5b8a2"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 3,
+          "pi": 7
+        },
+        {
+          "id": "v0409",
+          "name": "Ivory tailored wide-leg trousers",
+          "collection": "Old Money Style — Women",
+          "story": "Soft structure and a measured palette, composed for everyday life.",
+          "season": "Resort / 2027",
+          "category": "Women",
+          "color": "Ivory",
+          "hex": "#e9e2d2",
+          "colors": [
+            {
+              "name": "Ivory",
+              "hex": "#e9e2d2"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 3,
+          "pi": 8
+        },
+        {
+          "id": "v0410",
+          "name": "Black cotton boat-neck striped top",
+          "collection": "Old Money Style — Women",
+          "story": "Soft structure and a measured palette, composed for everyday life.",
+          "season": "Resort / 2027",
+          "category": "Women",
+          "color": "Black",
+          "hex": "#282624",
+          "colors": [
+            {
+              "name": "Black",
+              "hex": "#282624"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 3,
+          "pi": 9
+        }
+      ]
+    },
+    {
+      "id": "expanded-11",
+      "products": [
+        {
+          "id": "v0501",
+          "name": "Navy child two-piece soft cotton suit",
+          "collection": "Children Suits & Dresses",
+          "story": "Comfortable occasion pieces, carefully sized for growing days.",
+          "season": "Celebrations / 2027",
+          "category": "Children",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            }
+          ],
+          "child": true,
+          "essential": false,
+          "ci": 4,
+          "pi": 0
+        },
+        {
+          "id": "v0502",
+          "name": "Sage child long-sleeve gathered midi dress",
+          "collection": "Children Suits & Dresses",
+          "story": "Comfortable occasion pieces, carefully sized for growing days.",
+          "season": "Celebrations / 2027",
+          "category": "Children",
+          "color": "Sage",
+          "hex": "#9da994",
+          "colors": [
+            {
+              "name": "Sage",
+              "hex": "#9da994"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": true,
+          "essential": false,
+          "ci": 4,
+          "pi": 1
+        },
+        {
+          "id": "v0503",
+          "name": "Stone child linen waistcoat and trousers",
+          "collection": "Children Suits & Dresses",
+          "story": "Comfortable occasion pieces, carefully sized for growing days.",
+          "season": "Celebrations / 2027",
+          "category": "Children",
+          "color": "Stone",
+          "hex": "#b9ad96",
+          "colors": [
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": true,
+          "essential": false,
+          "ci": 4,
+          "pi": 2
+        },
+        {
+          "id": "v0504",
+          "name": "Rose child short-sleeve cotton party dress",
+          "collection": "Children Suits & Dresses",
+          "story": "Comfortable occasion pieces, carefully sized for growing days.",
+          "season": "Celebrations / 2027",
+          "category": "Children",
+          "color": "Rose",
+          "hex": "#c89b9b",
+          "colors": [
+            {
+              "name": "Rose",
+              "hex": "#c89b9b"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": true,
+          "essential": false,
+          "ci": 4,
+          "pi": 3
+        }
+      ]
+    },
+    {
+      "id": "expanded-12",
+      "products": [
+        {
+          "id": "v0505",
+          "name": "Charcoal child soft jersey blazer and trousers",
+          "collection": "Children Suits & Dresses",
+          "story": "Comfortable occasion pieces, carefully sized for growing days.",
+          "season": "Celebrations / 2027",
+          "category": "Children",
+          "color": "Charcoal",
+          "hex": "#494746",
+          "colors": [
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": true,
+          "essential": false,
+          "ci": 4,
+          "pi": 4
+        },
+        {
+          "id": "v0506",
+          "name": "Ivory child long-sleeve embroidered cotton dress",
+          "collection": "Children Suits & Dresses",
+          "story": "Comfortable occasion pieces, carefully sized for growing days.",
+          "season": "Celebrations / 2027",
+          "category": "Children",
+          "color": "Ivory",
+          "hex": "#e9e2d2",
+          "colors": [
+            {
+              "name": "Ivory",
+              "hex": "#e9e2d2"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": true,
+          "essential": false,
+          "ci": 4,
+          "pi": 5
+        },
+        {
+          "id": "v0507",
+          "name": "Blue child cotton vest and chino set",
+          "collection": "Children Suits & Dresses",
+          "story": "Comfortable occasion pieces, carefully sized for growing days.",
+          "season": "Celebrations / 2027",
+          "category": "Children",
+          "color": "Blue",
+          "hex": "#7594b0",
+          "colors": [
+            {
+              "name": "Blue",
+              "hex": "#7594b0"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": true,
+          "essential": false,
+          "ci": 4,
+          "pi": 6
+        },
+        {
+          "id": "v0508",
+          "name": "Plum child velvet long-sleeve occasion dress",
+          "collection": "Children Suits & Dresses",
+          "story": "Comfortable occasion pieces, carefully sized for growing days.",
+          "season": "Celebrations / 2027",
+          "category": "Children",
+          "color": "Plum",
+          "hex": "#624053",
+          "colors": [
+            {
+              "name": "Plum",
+              "hex": "#624053"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": true,
+          "essential": false,
+          "ci": 4,
+          "pi": 7
+        }
+      ]
+    },
+    {
+      "id": "expanded-13",
+      "products": [
+        {
+          "id": "v0509",
+          "name": "Sand child linen shirt and trouser set",
+          "collection": "Children Suits & Dresses",
+          "story": "Comfortable occasion pieces, carefully sized for growing days.",
+          "season": "Celebrations / 2027",
+          "category": "Children",
+          "color": "Sand",
+          "hex": "#c4b496",
+          "colors": [
+            {
+              "name": "Sand",
+              "hex": "#c4b496"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": true,
+          "essential": false,
+          "ci": 4,
+          "pi": 8
+        },
+        {
+          "id": "v0510",
+          "name": "Forest child corduroy pinafore with cream blouse",
+          "collection": "Children Suits & Dresses",
+          "story": "Comfortable occasion pieces, carefully sized for growing days.",
+          "season": "Celebrations / 2027",
+          "category": "Children",
+          "color": "Forest",
+          "hex": "#455b42",
+          "colors": [
+            {
+              "name": "Forest",
+              "hex": "#455b42"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": true,
+          "essential": false,
+          "ci": 4,
+          "pi": 9
+        },
+        {
+          "id": "v0601",
+          "name": "Navy notch-lapel wool three-piece suit",
+          "collection": "Three-Piece Suits",
+          "story": "Jacket, waistcoat, and trousers. A complete study in tailoring.",
+          "season": "Tailoring / 2026",
+          "category": "Men",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 5,
+          "pi": 0
+        },
+        {
+          "id": "v0602",
+          "name": "Charcoal pinstripe three-piece suit",
+          "collection": "Three-Piece Suits",
+          "story": "Jacket, waistcoat, and trousers. A complete study in tailoring.",
+          "season": "Tailoring / 2026",
+          "category": "Men",
+          "color": "Charcoal",
+          "hex": "#494746",
+          "colors": [
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 5,
+          "pi": 1
+        }
+      ]
+    },
+    {
+      "id": "expanded-14",
+      "products": [
+        {
+          "id": "v0603",
+          "name": "Stone linen three-piece suit",
+          "collection": "Three-Piece Suits",
+          "story": "Jacket, waistcoat, and trousers. A complete study in tailoring.",
+          "season": "Tailoring / 2026",
+          "category": "Men",
+          "color": "Stone",
+          "hex": "#b9ad96",
+          "colors": [
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 5,
+          "pi": 2
+        },
+        {
+          "id": "v0604",
+          "name": "Chocolate herringbone three-piece suit",
+          "collection": "Three-Piece Suits",
+          "story": "Jacket, waistcoat, and trousers. A complete study in tailoring.",
+          "season": "Tailoring / 2026",
+          "category": "Men",
+          "color": "Chocolate",
+          "hex": "#5b4033",
+          "colors": [
+            {
+              "name": "Chocolate",
+              "hex": "#5b4033"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 5,
+          "pi": 3
+        },
+        {
+          "id": "v0605",
+          "name": "Black evening three-piece suit",
+          "collection": "Three-Piece Suits",
+          "story": "Jacket, waistcoat, and trousers. A complete study in tailoring.",
+          "season": "Tailoring / 2026",
+          "category": "Men",
+          "color": "Black",
+          "hex": "#282624",
+          "colors": [
+            {
+              "name": "Black",
+              "hex": "#282624"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 5,
+          "pi": 4
+        },
+        {
+          "id": "v0606",
+          "name": "Olive wool three-piece suit",
+          "collection": "Three-Piece Suits",
+          "story": "Jacket, waistcoat, and trousers. A complete study in tailoring.",
+          "season": "Tailoring / 2026",
+          "category": "Men",
+          "color": "Olive",
+          "hex": "#6c7355",
+          "colors": [
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 5,
+          "pi": 5
+        }
+      ]
+    },
+    {
+      "id": "expanded-15",
+      "products": [
+        {
+          "id": "v0607",
+          "name": "Light grey checked three-piece suit",
+          "collection": "Three-Piece Suits",
+          "story": "Jacket, waistcoat, and trousers. A complete study in tailoring.",
+          "season": "Tailoring / 2026",
+          "category": "Men",
+          "color": "Light",
+          "hex": "#aaa8a3",
+          "colors": [
+            {
+              "name": "Light",
+              "hex": "#aaa8a3"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 5,
+          "pi": 6
+        },
+        {
+          "id": "v0608",
+          "name": "Burgundy twill three-piece suit",
+          "collection": "Three-Piece Suits",
+          "story": "Jacket, waistcoat, and trousers. A complete study in tailoring.",
+          "season": "Tailoring / 2026",
+          "category": "Men",
+          "color": "Burgundy",
+          "hex": "#682f3c",
+          "colors": [
+            {
+              "name": "Burgundy",
+              "hex": "#682f3c"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 5,
+          "pi": 7
+        },
+        {
+          "id": "v0609",
+          "name": "Camel flannel three-piece suit",
+          "collection": "Three-Piece Suits",
+          "story": "Jacket, waistcoat, and trousers. A complete study in tailoring.",
+          "season": "Tailoring / 2026",
+          "category": "Men",
+          "color": "Camel",
+          "hex": "#b58e62",
+          "colors": [
+            {
+              "name": "Camel",
+              "hex": "#b58e62"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 5,
+          "pi": 8
+        },
+        {
+          "id": "v0610",
+          "name": "Midnight peak-lapel three-piece suit",
+          "collection": "Three-Piece Suits",
+          "story": "Jacket, waistcoat, and trousers. A complete study in tailoring.",
+          "season": "Tailoring / 2026",
+          "category": "Men",
+          "color": "Midnight",
+          "hex": "#202838",
+          "colors": [
+            {
+              "name": "Midnight",
+              "hex": "#202838"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 5,
+          "pi": 9
+        }
+      ]
+    },
+    {
+      "id": "expanded-16",
+      "products": [
+        {
+          "id": "v0701",
+          "name": "White heavyweight boxy crew-neck T-shirt",
+          "collection": "T-Shirts",
+          "story": "Distinctive necklines and natural jersey for the daily rotation.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "White",
+          "hex": "#eeeae2",
+          "colors": [
+            {
+              "name": "White",
+              "hex": "#eeeae2"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 6,
+          "pi": 0
+        },
+        {
+          "id": "v0702",
+          "name": "Black fine-rib fitted crew-neck T-shirt",
+          "collection": "T-Shirts",
+          "story": "Distinctive necklines and natural jersey for the daily rotation.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Black",
+          "hex": "#282624",
+          "colors": [
+            {
+              "name": "Black",
+              "hex": "#282624"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 6,
+          "pi": 1
+        },
+        {
+          "id": "v0703",
+          "name": "Slate dropped-shoulder cotton T-shirt",
+          "collection": "T-Shirts",
+          "story": "Distinctive necklines and natural jersey for the daily rotation.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Slate",
+          "hex": "#777b80",
+          "colors": [
+            {
+              "name": "Slate",
+              "hex": "#777b80"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 6,
+          "pi": 2
+        },
+        {
+          "id": "v0704",
+          "name": "Olive cotton pocket T-shirt",
+          "collection": "T-Shirts",
+          "story": "Distinctive necklines and natural jersey for the daily rotation.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Olive",
+          "hex": "#6c7355",
+          "colors": [
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 6,
+          "pi": 3
+        }
+      ]
+    },
+    {
+      "id": "expanded-17",
+      "products": [
+        {
+          "id": "v0705",
+          "name": "Cream long-sleeve cotton Henley shirt",
+          "collection": "T-Shirts",
+          "story": "Distinctive necklines and natural jersey for the daily rotation.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Cream",
+          "hex": "#e9dfca",
+          "colors": [
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 6,
+          "pi": 4
+        },
+        {
+          "id": "v0706",
+          "name": "Navy cotton Breton-striped T-shirt",
+          "collection": "T-Shirts",
+          "story": "Distinctive necklines and natural jersey for the daily rotation.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 6,
+          "pi": 5
+        },
+        {
+          "id": "v0707",
+          "name": "Clay washed oversized cotton T-shirt",
+          "collection": "T-Shirts",
+          "story": "Distinctive necklines and natural jersey for the daily rotation.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Clay",
+          "hex": "#a77b66",
+          "colors": [
+            {
+              "name": "Clay",
+              "hex": "#a77b66"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 6,
+          "pi": 6
+        },
+        {
+          "id": "v0708",
+          "name": "Chocolate cotton mock-neck T-shirt",
+          "collection": "T-Shirts",
+          "story": "Distinctive necklines and natural jersey for the daily rotation.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Chocolate",
+          "hex": "#5b4033",
+          "colors": [
+            {
+              "name": "Chocolate",
+              "hex": "#5b4033"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 6,
+          "pi": 7
+        }
+      ]
+    },
+    {
+      "id": "expanded-18",
+      "products": [
+        {
+          "id": "v0709",
+          "name": "Grey marl relaxed raglan T-shirt",
+          "collection": "T-Shirts",
+          "story": "Distinctive necklines and natural jersey for the daily rotation.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Grey",
+          "hex": "#92908a",
+          "colors": [
+            {
+              "name": "Grey",
+              "hex": "#92908a"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 6,
+          "pi": 8
+        },
+        {
+          "id": "v0710",
+          "name": "Sage cotton curved-hem T-shirt",
+          "collection": "T-Shirts",
+          "story": "Distinctive necklines and natural jersey for the daily rotation.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Sage",
+          "hex": "#9da994",
+          "colors": [
+            {
+              "name": "Sage",
+              "hex": "#9da994"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 6,
+          "pi": 9
+        },
+        {
+          "id": "v0801",
+          "name": "Charcoal double-pleat wool trousers",
+          "collection": "Trousers",
+          "story": "A deliberate line, from relaxed pleats to evening drape.",
+          "season": "Tailoring / 2027",
+          "category": "Formal",
+          "color": "Charcoal",
+          "hex": "#494746",
+          "colors": [
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 7,
+          "pi": 0
+        },
+        {
+          "id": "v0802",
+          "name": "Ivory wide-leg crepe trousers",
+          "collection": "Trousers",
+          "story": "A deliberate line, from relaxed pleats to evening drape.",
+          "season": "Tailoring / 2027",
+          "category": "Formal",
+          "color": "Ivory",
+          "hex": "#e9e2d2",
+          "colors": [
+            {
+              "name": "Ivory",
+              "hex": "#e9e2d2"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 7,
+          "pi": 1
+        }
+      ]
+    },
+    {
+      "id": "expanded-19",
+      "products": [
+        {
+          "id": "v0803",
+          "name": "Navy tapered wool trousers",
+          "collection": "Trousers",
+          "story": "A deliberate line, from relaxed pleats to evening drape.",
+          "season": "Tailoring / 2027",
+          "category": "Formal",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 7,
+          "pi": 2
+        },
+        {
+          "id": "v0804",
+          "name": "Camel high-rise flannel trousers",
+          "collection": "Trousers",
+          "story": "A deliberate line, from relaxed pleats to evening drape.",
+          "season": "Tailoring / 2027",
+          "category": "Formal",
+          "color": "Camel",
+          "hex": "#b58e62",
+          "colors": [
+            {
+              "name": "Camel",
+              "hex": "#b58e62"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 7,
+          "pi": 3
+        },
+        {
+          "id": "v0805",
+          "name": "Black side-tab evening trousers",
+          "collection": "Trousers",
+          "story": "A deliberate line, from relaxed pleats to evening drape.",
+          "season": "Tailoring / 2027",
+          "category": "Formal",
+          "color": "Black",
+          "hex": "#282624",
+          "colors": [
+            {
+              "name": "Black",
+              "hex": "#282624"
+            },
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 7,
+          "pi": 4
+        },
+        {
+          "id": "v0806",
+          "name": "Olive relaxed TENCEL trousers",
+          "collection": "Trousers",
+          "story": "A deliberate line, from relaxed pleats to evening drape.",
+          "season": "Tailoring / 2027",
+          "category": "Formal",
+          "color": "Olive",
+          "hex": "#6c7355",
+          "colors": [
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 7,
+          "pi": 5
+        }
+      ]
+    },
+    {
+      "id": "expanded-20",
+      "products": [
+        {
+          "id": "v0807",
+          "name": "Chocolate cropped wool trousers",
+          "collection": "Trousers",
+          "story": "A deliberate line, from relaxed pleats to evening drape.",
+          "season": "Tailoring / 2027",
+          "category": "Formal",
+          "color": "Chocolate",
+          "hex": "#5b4033",
+          "colors": [
+            {
+              "name": "Chocolate",
+              "hex": "#5b4033"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 7,
+          "pi": 6
+        },
+        {
+          "id": "v0808",
+          "name": "Stone straight-leg linen trousers",
+          "collection": "Trousers",
+          "story": "A deliberate line, from relaxed pleats to evening drape.",
+          "season": "Tailoring / 2027",
+          "category": "Formal",
+          "color": "Stone",
+          "hex": "#b9ad96",
+          "colors": [
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 7,
+          "pi": 7
+        },
+        {
+          "id": "v0809",
+          "name": "Slate pinstripe tailored trousers",
+          "collection": "Trousers",
+          "story": "A deliberate line, from relaxed pleats to evening drape.",
+          "season": "Tailoring / 2027",
+          "category": "Formal",
+          "color": "Slate",
+          "hex": "#777b80",
+          "colors": [
+            {
+              "name": "Slate",
+              "hex": "#777b80"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 7,
+          "pi": 8
+        },
+        {
+          "id": "v0810",
+          "name": "Burgundy fluid wide-leg trousers",
+          "collection": "Trousers",
+          "story": "A deliberate line, from relaxed pleats to evening drape.",
+          "season": "Tailoring / 2027",
+          "category": "Formal",
+          "color": "Burgundy",
+          "hex": "#682f3c",
+          "colors": [
+            {
+              "name": "Burgundy",
+              "hex": "#682f3c"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 7,
+          "pi": 9
+        }
+      ]
+    },
+    {
+      "id": "expanded-21",
+      "products": [
+        {
+          "id": "v0901",
+          "name": "Indigo straight-leg cotton jeans",
+          "collection": "Pants / Chinos / Jeans",
+          "story": "Honest twills, washed denim, and shapes made for movement.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Indigo",
+          "hex": "#374c6c",
+          "colors": [
+            {
+              "name": "Indigo",
+              "hex": "#374c6c"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 8,
+          "pi": 0
+        },
+        {
+          "id": "v0902",
+          "name": "Ecru wide-leg cotton jeans",
+          "collection": "Pants / Chinos / Jeans",
+          "story": "Honest twills, washed denim, and shapes made for movement.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Ecru",
+          "hex": "#d8cdb9",
+          "colors": [
+            {
+              "name": "Ecru",
+              "hex": "#d8cdb9"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 8,
+          "pi": 1
+        },
+        {
+          "id": "v0903",
+          "name": "Black tapered cotton jeans",
+          "collection": "Pants / Chinos / Jeans",
+          "story": "Honest twills, washed denim, and shapes made for movement.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Black",
+          "hex": "#282624",
+          "colors": [
+            {
+              "name": "Black",
+              "hex": "#282624"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 8,
+          "pi": 2
+        },
+        {
+          "id": "v0904",
+          "name": "Sand straight-leg cotton chinos",
+          "collection": "Pants / Chinos / Jeans",
+          "story": "Honest twills, washed denim, and shapes made for movement.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Sand",
+          "hex": "#c4b496",
+          "colors": [
+            {
+              "name": "Sand",
+              "hex": "#c4b496"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 8,
+          "pi": 3
+        }
+      ]
+    },
+    {
+      "id": "expanded-22",
+      "products": [
+        {
+          "id": "v0905",
+          "name": "Olive relaxed cotton chinos",
+          "collection": "Pants / Chinos / Jeans",
+          "story": "Honest twills, washed denim, and shapes made for movement.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Olive",
+          "hex": "#6c7355",
+          "colors": [
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 8,
+          "pi": 4
+        },
+        {
+          "id": "v0906",
+          "name": "Chocolate cotton carpenter pants",
+          "collection": "Pants / Chinos / Jeans",
+          "story": "Honest twills, washed denim, and shapes made for movement.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Chocolate",
+          "hex": "#5b4033",
+          "colors": [
+            {
+              "name": "Chocolate",
+              "hex": "#5b4033"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 8,
+          "pi": 5
+        },
+        {
+          "id": "v0907",
+          "name": "Grey washed barrel-leg jeans",
+          "collection": "Pants / Chinos / Jeans",
+          "story": "Honest twills, washed denim, and shapes made for movement.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Grey",
+          "hex": "#92908a",
+          "colors": [
+            {
+              "name": "Grey",
+              "hex": "#92908a"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 8,
+          "pi": 6
+        },
+        {
+          "id": "v0908",
+          "name": "Navy cotton five-pocket pants",
+          "collection": "Pants / Chinos / Jeans",
+          "story": "Honest twills, washed denim, and shapes made for movement.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 8,
+          "pi": 7
+        }
+      ]
+    },
+    {
+      "id": "expanded-23",
+      "products": [
+        {
+          "id": "v0909",
+          "name": "Stone stretch-cotton cropped chinos",
+          "collection": "Pants / Chinos / Jeans",
+          "story": "Honest twills, washed denim, and shapes made for movement.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Stone",
+          "hex": "#b9ad96",
+          "colors": [
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 8,
+          "pi": 8
+        },
+        {
+          "id": "v0910",
+          "name": "Blue washed relaxed selvedge jeans",
+          "collection": "Pants / Chinos / Jeans",
+          "story": "Honest twills, washed denim, and shapes made for movement.",
+          "season": "Everyday / 2027",
+          "category": "Streetwear",
+          "color": "Blue",
+          "hex": "#7594b0",
+          "colors": [
+            {
+              "name": "Blue",
+              "hex": "#7594b0"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 8,
+          "pi": 9
+        },
+        {
+          "id": "v1001",
+          "name": "Black cotton boxer briefs three-pack",
+          "collection": "Underwear & Essentials",
+          "story": "Soft foundations in breathable cotton. Considered down to the seam.",
+          "season": "Foundations / 2027",
+          "category": "Essentials",
+          "color": "Black",
+          "hex": "#282624",
+          "colors": [
+            {
+              "name": "Black",
+              "hex": "#282624"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": true,
+          "ci": 9,
+          "pi": 0
+        },
+        {
+          "id": "v1002",
+          "name": "White cotton crew socks three-pack",
+          "collection": "Underwear & Essentials",
+          "story": "Soft foundations in breathable cotton. Considered down to the seam.",
+          "season": "Foundations / 2027",
+          "category": "Essentials",
+          "color": "White",
+          "hex": "#eeeae2",
+          "colors": [
+            {
+              "name": "White",
+              "hex": "#eeeae2"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": true,
+          "ci": 9,
+          "pi": 1
+        }
+      ]
+    },
+    {
+      "id": "expanded-24",
+      "products": [
+        {
+          "id": "v1003",
+          "name": "Oat ribbed cotton lounge tank",
+          "collection": "Underwear & Essentials",
+          "story": "Soft foundations in breathable cotton. Considered down to the seam.",
+          "season": "Foundations / 2027",
+          "category": "Essentials",
+          "color": "Oat",
+          "hex": "#c5b8a2",
+          "colors": [
+            {
+              "name": "Oat",
+              "hex": "#c5b8a2"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": true,
+          "ci": 9,
+          "pi": 2
+        },
+        {
+          "id": "v1004",
+          "name": "Navy cotton woven boxer shorts",
+          "collection": "Underwear & Essentials",
+          "story": "Soft foundations in breathable cotton. Considered down to the seam.",
+          "season": "Foundations / 2027",
+          "category": "Essentials",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": true,
+          "ci": 9,
+          "pi": 3
+        },
+        {
+          "id": "v1005",
+          "name": "Cream soft cotton camisole",
+          "collection": "Underwear & Essentials",
+          "story": "Soft foundations in breathable cotton. Considered down to the seam.",
+          "season": "Foundations / 2027",
+          "category": "Essentials",
+          "color": "Cream",
+          "hex": "#e9dfca",
+          "colors": [
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": true,
+          "ci": 9,
+          "pi": 4
+        },
+        {
+          "id": "v1006",
+          "name": "Grey cotton thermal long-sleeve base layer",
+          "collection": "Underwear & Essentials",
+          "story": "Soft foundations in breathable cotton. Considered down to the seam.",
+          "season": "Foundations / 2027",
+          "category": "Essentials",
+          "color": "Grey",
+          "hex": "#92908a",
+          "colors": [
+            {
+              "name": "Grey",
+              "hex": "#92908a"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": true,
+          "ci": 9,
+          "pi": 5
+        }
+      ]
+    },
+    {
+      "id": "expanded-25",
+      "products": [
+        {
+          "id": "v1007",
+          "name": "Black cotton full-coverage briefs three-pack",
+          "collection": "Underwear & Essentials",
+          "story": "Soft foundations in breathable cotton. Considered down to the seam.",
+          "season": "Foundations / 2027",
+          "category": "Essentials",
+          "color": "Black",
+          "hex": "#282624",
+          "colors": [
+            {
+              "name": "Black",
+              "hex": "#282624"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": true,
+          "ci": 9,
+          "pi": 6
+        },
+        {
+          "id": "v1008",
+          "name": "Stone cotton long lounge shorts",
+          "collection": "Underwear & Essentials",
+          "story": "Soft foundations in breathable cotton. Considered down to the seam.",
+          "season": "Foundations / 2027",
+          "category": "Essentials",
+          "color": "Stone",
+          "hex": "#b9ad96",
+          "colors": [
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": true,
+          "ci": 9,
+          "pi": 7
+        },
+        {
+          "id": "v1009",
+          "name": "Ivory ribbed cotton sleeveless undershirt",
+          "collection": "Underwear & Essentials",
+          "story": "Soft foundations in breathable cotton. Considered down to the seam.",
+          "season": "Foundations / 2027",
+          "category": "Essentials",
+          "color": "Ivory",
+          "hex": "#e9e2d2",
+          "colors": [
+            {
+              "name": "Ivory",
+              "hex": "#e9e2d2"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": true,
+          "ci": 9,
+          "pi": 8
+        },
+        {
+          "id": "v1010",
+          "name": "Chocolate cotton relaxed lounge trousers",
+          "collection": "Underwear & Essentials",
+          "story": "Soft foundations in breathable cotton. Considered down to the seam.",
+          "season": "Foundations / 2027",
+          "category": "Essentials",
+          "color": "Chocolate",
+          "hex": "#5b4033",
+          "colors": [
+            {
+              "name": "Chocolate",
+              "hex": "#5b4033"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": true,
+          "ci": 9,
+          "pi": 9
+        }
+      ]
+    },
+    {
+      "id": "expanded-26",
+      "products": [
+        {
+          "id": "v1101",
+          "name": "White cotton Oxford button-down shirt",
+          "collection": "Shirts & Polos",
+          "story": "Woven texture and clean collars, ready for the working week or weekend.",
+          "season": "Everyday / 2027",
+          "category": "Men",
+          "color": "White",
+          "hex": "#eeeae2",
+          "colors": [
+            {
+              "name": "White",
+              "hex": "#eeeae2"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 10,
+          "pi": 0
+        },
+        {
+          "id": "v1102",
+          "name": "Navy cotton pique polo shirt",
+          "collection": "Shirts & Polos",
+          "story": "Woven texture and clean collars, ready for the working week or weekend.",
+          "season": "Everyday / 2027",
+          "category": "Men",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 10,
+          "pi": 1
+        },
+        {
+          "id": "v1103",
+          "name": "Sky blue linen camp-collar shirt",
+          "collection": "Shirts & Polos",
+          "story": "Woven texture and clean collars, ready for the working week or weekend.",
+          "season": "Everyday / 2027",
+          "category": "Men",
+          "color": "Sky",
+          "hex": "#80786c",
+          "colors": [
+            {
+              "name": "Sky",
+              "hex": "#80786c"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 10,
+          "pi": 2
+        },
+        {
+          "id": "v1104",
+          "name": "Cream textured knit polo shirt",
+          "collection": "Shirts & Polos",
+          "story": "Woven texture and clean collars, ready for the working week or weekend.",
+          "season": "Everyday / 2027",
+          "category": "Men",
+          "color": "Cream",
+          "hex": "#e9dfca",
+          "colors": [
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 10,
+          "pi": 3
+        }
+      ]
+    },
+    {
+      "id": "expanded-27",
+      "products": [
+        {
+          "id": "v1105",
+          "name": "Olive cotton utility shirt",
+          "collection": "Shirts & Polos",
+          "story": "Woven texture and clean collars, ready for the working week or weekend.",
+          "season": "Everyday / 2027",
+          "category": "Men",
+          "color": "Olive",
+          "hex": "#6c7355",
+          "colors": [
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 10,
+          "pi": 4
+        },
+        {
+          "id": "v1106",
+          "name": "Blue striped cotton poplin shirt",
+          "collection": "Shirts & Polos",
+          "story": "Woven texture and clean collars, ready for the working week or weekend.",
+          "season": "Everyday / 2027",
+          "category": "Men",
+          "color": "Blue",
+          "hex": "#7594b0",
+          "colors": [
+            {
+              "name": "Blue",
+              "hex": "#7594b0"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 10,
+          "pi": 5
+        },
+        {
+          "id": "v1107",
+          "name": "Burgundy long-sleeve jersey polo shirt",
+          "collection": "Shirts & Polos",
+          "story": "Woven texture and clean collars, ready for the working week or weekend.",
+          "season": "Everyday / 2027",
+          "category": "Men",
+          "color": "Burgundy",
+          "hex": "#682f3c",
+          "colors": [
+            {
+              "name": "Burgundy",
+              "hex": "#682f3c"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 10,
+          "pi": 6
+        },
+        {
+          "id": "v1108",
+          "name": "Sand linen mandarin-collar shirt",
+          "collection": "Shirts & Polos",
+          "story": "Woven texture and clean collars, ready for the working week or weekend.",
+          "season": "Everyday / 2027",
+          "category": "Men",
+          "color": "Sand",
+          "hex": "#c4b496",
+          "colors": [
+            {
+              "name": "Sand",
+              "hex": "#c4b496"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 10,
+          "pi": 7
+        }
+      ]
+    },
+    {
+      "id": "expanded-28",
+      "products": [
+        {
+          "id": "v1109",
+          "name": "Chocolate cotton corduroy shirt",
+          "collection": "Shirts & Polos",
+          "story": "Woven texture and clean collars, ready for the working week or weekend.",
+          "season": "Everyday / 2027",
+          "category": "Men",
+          "color": "Chocolate",
+          "hex": "#5b4033",
+          "colors": [
+            {
+              "name": "Chocolate",
+              "hex": "#5b4033"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 10,
+          "pi": 8
+        },
+        {
+          "id": "v1110",
+          "name": "Sage cotton seersucker short-sleeve shirt",
+          "collection": "Shirts & Polos",
+          "story": "Woven texture and clean collars, ready for the working week or weekend.",
+          "season": "Everyday / 2027",
+          "category": "Men",
+          "color": "Sage",
+          "hex": "#9da994",
+          "colors": [
+            {
+              "name": "Sage",
+              "hex": "#9da994"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 10,
+          "pi": 9
+        },
+        {
+          "id": "v1201",
+          "name": "Camel double-breasted wool coat",
+          "collection": "Coats, Jackets & Knitwear",
+          "story": "Layers with substance. Soft yarns, purposeful pockets, and lasting form.",
+          "season": "Autumn / Winter 2026",
+          "category": "Women",
+          "color": "Camel",
+          "hex": "#b58e62",
+          "colors": [
+            {
+              "name": "Camel",
+              "hex": "#b58e62"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 11,
+          "pi": 0
+        },
+        {
+          "id": "v1202",
+          "name": "Black matte cotton field jacket",
+          "collection": "Coats, Jackets & Knitwear",
+          "story": "Layers with substance. Soft yarns, purposeful pockets, and lasting form.",
+          "season": "Autumn / Winter 2026",
+          "category": "Women",
+          "color": "Black",
+          "hex": "#282624",
+          "colors": [
+            {
+              "name": "Black",
+              "hex": "#282624"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 11,
+          "pi": 1
+        }
+      ]
+    },
+    {
+      "id": "expanded-29",
+      "products": [
+        {
+          "id": "v1203",
+          "name": "Oat chunky merino crew-neck sweater",
+          "collection": "Coats, Jackets & Knitwear",
+          "story": "Layers with substance. Soft yarns, purposeful pockets, and lasting form.",
+          "season": "Autumn / Winter 2026",
+          "category": "Women",
+          "color": "Oat",
+          "hex": "#c5b8a2",
+          "colors": [
+            {
+              "name": "Oat",
+              "hex": "#c5b8a2"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 11,
+          "pi": 2
+        },
+        {
+          "id": "v1204",
+          "name": "Navy wool pea coat",
+          "collection": "Coats, Jackets & Knitwear",
+          "story": "Layers with substance. Soft yarns, purposeful pockets, and lasting form.",
+          "season": "Autumn / Winter 2026",
+          "category": "Women",
+          "color": "Navy",
+          "hex": "#273349",
+          "colors": [
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            },
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 11,
+          "pi": 3
+        },
+        {
+          "id": "v1205",
+          "name": "Olive quilted cotton liner jacket",
+          "collection": "Coats, Jackets & Knitwear",
+          "story": "Layers with substance. Soft yarns, purposeful pockets, and lasting form.",
+          "season": "Autumn / Winter 2026",
+          "category": "Women",
+          "color": "Olive",
+          "hex": "#6c7355",
+          "colors": [
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 11,
+          "pi": 4
+        },
+        {
+          "id": "v1206",
+          "name": "Chocolate cable-knit cardigan",
+          "collection": "Coats, Jackets & Knitwear",
+          "story": "Layers with substance. Soft yarns, purposeful pockets, and lasting form.",
+          "season": "Autumn / Winter 2026",
+          "category": "Women",
+          "color": "Chocolate",
+          "hex": "#5b4033",
+          "colors": [
+            {
+              "name": "Chocolate",
+              "hex": "#5b4033"
+            },
+            {
+              "name": "Black",
+              "hex": "#282624"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 11,
+          "pi": 5
+        }
+      ]
+    },
+    {
+      "id": "expanded-30",
+      "products": [
+        {
+          "id": "v1207",
+          "name": "Charcoal wool zip-neck sweater",
+          "collection": "Coats, Jackets & Knitwear",
+          "story": "Layers with substance. Soft yarns, purposeful pockets, and lasting form.",
+          "season": "Autumn / Winter 2026",
+          "category": "Women",
+          "color": "Charcoal",
+          "hex": "#494746",
+          "colors": [
+            {
+              "name": "Charcoal",
+              "hex": "#494746"
+            },
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 11,
+          "pi": 6
+        },
+        {
+          "id": "v1208",
+          "name": "Stone cotton gabardine trench coat",
+          "collection": "Coats, Jackets & Knitwear",
+          "story": "Layers with substance. Soft yarns, purposeful pockets, and lasting form.",
+          "season": "Autumn / Winter 2026",
+          "category": "Women",
+          "color": "Stone",
+          "hex": "#b9ad96",
+          "colors": [
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            },
+            {
+              "name": "Olive",
+              "hex": "#6c7355"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 11,
+          "pi": 7
+        },
+        {
+          "id": "v1209",
+          "name": "Burgundy fine-knit merino roll-neck sweater",
+          "collection": "Coats, Jackets & Knitwear",
+          "story": "Layers with substance. Soft yarns, purposeful pockets, and lasting form.",
+          "season": "Autumn / Winter 2026",
+          "category": "Women",
+          "color": "Burgundy",
+          "hex": "#682f3c",
+          "colors": [
+            {
+              "name": "Burgundy",
+              "hex": "#682f3c"
+            },
+            {
+              "name": "Navy",
+              "hex": "#273349"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 11,
+          "pi": 8
+        },
+        {
+          "id": "v1210",
+          "name": "Cream wool cropped collarless jacket",
+          "collection": "Coats, Jackets & Knitwear",
+          "story": "Layers with substance. Soft yarns, purposeful pockets, and lasting form.",
+          "season": "Autumn / Winter 2026",
+          "category": "Women",
+          "color": "Cream",
+          "hex": "#e9dfca",
+          "colors": [
+            {
+              "name": "Cream",
+              "hex": "#e9dfca"
+            },
+            {
+              "name": "Stone",
+              "hex": "#b9ad96"
+            }
+          ],
+          "child": false,
+          "essential": false,
+          "ci": 11,
+          "pi": 9
+        }
+      ]
+    }
+  ],
+  "editorial": [
+    "Original warm SoHo design studio with oak worktable and fabric swatches, no logos or people",
+    "Original seam-making hands, cotton and linen worktable, no face or logos",
+    "Champagne-bronze silk folds with espresso shadows, no hard diagonal boundary"
+  ],
+  "processing": "Owner approved splitting and local responsive WebP/AVIF compression. No recoloring or upscaling."
+}

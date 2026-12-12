@@ -1,0 +1,4 @@
+/* The only approved header change: recover Menu space at the narrowest width. */
+@container studioheader (max-width:320px){
+  .site-header .header-actions.icon-actions{gap:2.5px!important}
+}

@@ -1,0 +1,15 @@
+{
+  "name": "velmora-studio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Original cinematic clothing shop with a shared website and Android backend",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "build": "node build.mjs dist/client",
+    "build:sites": "node scripts/build-worker.mjs",
+    "test": "node scripts/unpack-assets.mjs && node tests/commerce.test.cjs && node tests/catalog.test.cjs && node tests/report.test.cjs && node tests/links.test.cjs && node tests/shared-flow.mjs && node tests/expanded-flow.mjs && node tests/catalog-migration.mjs && node tests/header-orbit.test.cjs && node tests/closeout.test.cjs"
+  }
+}

@@ -1,0 +1,1627 @@
+[
+  {
+    "id": "p01",
+    "name": "The Form Coat",
+    "category": "Women",
+    "collection": "The Quiet Form",
+    "price": 428,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Recycled Italian wool · 80% wool, 20% recycled cashmere",
+    "fit": "Relaxed, ankle length. Take your usual size.",
+    "care": "Dry clean only. Store on a wide hanger.",
+    "description": "An architectural outer layer, cut with a generous shoulder and a soft, sculptural drape. Made slowly in a family-run atelier.",
+    "image": "public/designs/p01.svg",
+    "color": "Espresso",
+    "hex": "#3b2c22",
+    "stock": 12,
+    "badge": "Bestseller",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "public/designs/p01.svg"
+    ],
+    "collections": [
+      "The Quiet Form",
+      "Night Shift"
+    ],
+    "tags": [
+      "coat",
+      "Recycled",
+      "The Quiet Form"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": true,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Espresso",
+        "hex": "#3b2c22"
+      }
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "color": "Espresso",
+        "stock": 3
+      },
+      {
+        "size": "S",
+        "color": "Espresso",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "color": "Espresso",
+        "stock": 2
+      },
+      {
+        "size": "L",
+        "color": "Espresso",
+        "stock": 2
+      },
+      {
+        "size": "XL",
+        "color": "Espresso",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": "p02",
+    "name": "Sculpted Knit",
+    "category": "Women",
+    "collection": "Soft Structure",
+    "price": 188,
+    "salePrice": 158,
+    "rating": 0,
+    "fabric": "Merino wool · traceable mulesing-free yarn",
+    "fit": "Slightly relaxed. Model wears size S.",
+    "care": "Hand wash cold. Dry flat.",
+    "description": "A close-knit layer with a gentle volume through the sleeve. Quietly considered from every angle.",
+    "image": "public/designs/p02.svg",
+    "color": "Oat",
+    "hex": "#c7baa5",
+    "stock": 8,
+    "badge": "New",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "public/designs/p02.svg"
+    ],
+    "collections": [
+      "Soft Structure",
+      "Studio Essentials"
+    ],
+    "tags": [
+      "knit",
+      "Merino",
+      "Soft Structure"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": true,
+    "newArrival": true,
+    "colors": [
+      {
+        "name": "Oat",
+        "hex": "#c7baa5"
+      }
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "color": "Oat",
+        "stock": 2
+      },
+      {
+        "size": "S",
+        "color": "Oat",
+        "stock": 2
+      },
+      {
+        "size": "M",
+        "color": "Oat",
+        "stock": 2
+      },
+      {
+        "size": "L",
+        "color": "Oat",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": "p03",
+    "name": "Studio Overshirt",
+    "category": "Men",
+    "collection": "The Quiet Form",
+    "price": 248,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Organic cotton twill · garment washed",
+    "fit": "Boxy fit with dropped shoulder.",
+    "care": "Machine wash cold. Line dry.",
+    "description": "The in-between layer. A brushed twill overshirt with enough room for a knit underneath.",
+    "image": "public/designs/p03.svg",
+    "color": "Moss",
+    "hex": "#696a54",
+    "stock": 6,
+    "badge": "Low stock",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "public/designs/p03.svg"
+    ],
+    "collections": [
+      "The Quiet Form",
+      "Studio Essentials"
+    ],
+    "tags": [
+      "shirt",
+      "Organic",
+      "The Quiet Form"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": true,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Moss",
+        "hex": "#696a54"
+      }
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "color": "Moss",
+        "stock": 2
+      },
+      {
+        "size": "M",
+        "color": "Moss",
+        "stock": 2
+      },
+      {
+        "size": "L",
+        "color": "Moss",
+        "stock": 1
+      },
+      {
+        "size": "XL",
+        "color": "Moss",
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "id": "p04",
+    "name": "Everyday Trouser",
+    "category": "Women",
+    "collection": "Soft Structure",
+    "price": 218,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "TENCEL™ lyocell · responsible forestry",
+    "fit": "High-rise, wide leg. Size down for a closer fit.",
+    "care": "Cold wash inside out.",
+    "description": "An easy, generous drape with a considered high rise and a clean front pleat.",
+    "image": "public/designs/p04.svg",
+    "color": "Ink",
+    "hex": "#272724",
+    "stock": 18,
+    "badge": "",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "public/designs/p04.svg"
+    ],
+    "collections": [
+      "Soft Structure"
+    ],
+    "tags": [
+      "pants",
+      "TENCEL™",
+      "Soft Structure"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": true,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Ink",
+        "hex": "#272724"
+      }
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "color": "Ink",
+        "stock": 4
+      },
+      {
+        "size": "S",
+        "color": "Ink",
+        "stock": 4
+      },
+      {
+        "size": "M",
+        "color": "Ink",
+        "stock": 4
+      },
+      {
+        "size": "L",
+        "color": "Ink",
+        "stock": 3
+      },
+      {
+        "size": "XL",
+        "color": "Ink",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "id": "p05",
+    "name": "Open Collar Shirt",
+    "category": "Men",
+    "collection": "Soft Structure",
+    "price": 168,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Linen and organic cotton blend",
+    "fit": "Easy fit, true to size.",
+    "care": "Machine wash cold. Warm iron.",
+    "description": "A softly structured shirt for long light-filled days, made in breathable washed linen.",
+    "image": "public/designs/p05.svg",
+    "color": "Bone",
+    "hex": "#d4c9b8",
+    "stock": 21,
+    "badge": "New",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "public/designs/p05.svg"
+    ],
+    "collections": [
+      "Soft Structure",
+      "Studio Essentials"
+    ],
+    "tags": [
+      "shirt",
+      "Linen",
+      "Soft Structure"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": true,
+    "colors": [
+      {
+        "name": "Bone",
+        "hex": "#d4c9b8"
+      }
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "color": "Bone",
+        "stock": 6
+      },
+      {
+        "size": "M",
+        "color": "Bone",
+        "stock": 5
+      },
+      {
+        "size": "L",
+        "color": "Bone",
+        "stock": 5
+      },
+      {
+        "size": "XL",
+        "color": "Bone",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p06",
+    "name": "Weekend Knit",
+    "category": "Streetwear",
+    "collection": "Off Hours",
+    "price": 198,
+    "salePrice": 168,
+    "rating": 0,
+    "fabric": "Recycled cotton · 70% organic cotton, 30% recycled",
+    "fit": "Oversized. Choose your usual size.",
+    "care": "Gentle wash at 30°. Dry flat.",
+    "description": "A familiar shape with an unexpected weight. Designed to soften and stay with you.",
+    "image": "public/designs/p06.svg",
+    "color": "Clay",
+    "hex": "#9d6450",
+    "stock": 14,
+    "badge": "Sale",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "public/designs/p06.svg"
+    ],
+    "collections": [
+      "Off Hours"
+    ],
+    "tags": [
+      "knit",
+      "Recycled",
+      "Off Hours"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Clay",
+        "hex": "#9d6450"
+      }
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "color": "Clay",
+        "stock": 4
+      },
+      {
+        "size": "M",
+        "color": "Clay",
+        "stock": 4
+      },
+      {
+        "size": "L",
+        "color": "Clay",
+        "stock": 3
+      },
+      {
+        "size": "XL",
+        "color": "Clay",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "id": "p07",
+    "name": "Soft Leather Tote",
+    "category": "Accessories",
+    "collection": "The Quiet Form",
+    "price": 298,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Responsibly sourced Italian leather",
+    "fit": "W 38 × H 31 × D 12 cm. Fits a 14-inch laptop.",
+    "care": "Condition sparingly with neutral leather balm.",
+    "description": "An unlined, everyday tote with a softened edge and just enough room for the essentials.",
+    "image": "public/designs/p07.svg",
+    "color": "Cognac",
+    "hex": "#8f573a",
+    "stock": 4,
+    "badge": "Low stock",
+    "sizes": [
+      "One size"
+    ],
+    "images": [
+      "public/designs/p07.svg"
+    ],
+    "collections": [
+      "The Quiet Form"
+    ],
+    "tags": [
+      "bag",
+      "Responsibly",
+      "The Quiet Form"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Cognac",
+        "hex": "#8f573a"
+      }
+    ],
+    "variants": [
+      {
+        "size": "One size",
+        "color": "Cognac",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p08",
+    "name": "Longline Blazer",
+    "category": "Formal",
+    "collection": "The Quiet Form",
+    "price": 368,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Italian wool blend · partially recycled lining",
+    "fit": "Relaxed tailored fit. True to size.",
+    "care": "Dry clean only.",
+    "description": "The wardrobe anchor. A single-breasted blazer with a long, clean line and a soft shoulder.",
+    "image": "public/designs/p08.svg",
+    "color": "Charcoal",
+    "hex": "#444341",
+    "stock": 10,
+    "badge": "Bestseller",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "public/designs/p08.svg"
+    ],
+    "collections": [
+      "The Quiet Form",
+      "Night Shift"
+    ],
+    "tags": [
+      "blazer",
+      "Italian",
+      "The Quiet Form"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#444341"
+      }
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "color": "Charcoal",
+        "stock": 2
+      },
+      {
+        "size": "S",
+        "color": "Charcoal",
+        "stock": 2
+      },
+      {
+        "size": "M",
+        "color": "Charcoal",
+        "stock": 2
+      },
+      {
+        "size": "L",
+        "color": "Charcoal",
+        "stock": 2
+      },
+      {
+        "size": "XL",
+        "color": "Charcoal",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": "p09",
+    "name": "Ribbed Tank",
+    "category": "Women",
+    "collection": "Soft Structure",
+    "price": 78,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Organic cotton rib · GOTS certified",
+    "fit": "Close fit. Mid-hip length.",
+    "care": "Cold wash with similar colors.",
+    "description": "A dependable foundation in a sturdy, softly ribbed cotton.",
+    "image": "public/designs/p09.svg",
+    "color": "Chalk",
+    "hex": "#e8e1d5",
+    "stock": 32,
+    "badge": "",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "public/designs/p09.svg"
+    ],
+    "collections": [
+      "Soft Structure",
+      "Studio Essentials"
+    ],
+    "tags": [
+      "tank",
+      "Organic",
+      "Soft Structure"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Chalk",
+        "hex": "#e8e1d5"
+      }
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "color": "Chalk",
+        "stock": 8
+      },
+      {
+        "size": "S",
+        "color": "Chalk",
+        "stock": 8
+      },
+      {
+        "size": "M",
+        "color": "Chalk",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "color": "Chalk",
+        "stock": 8
+      }
+    ]
+  },
+  {
+    "id": "p10",
+    "name": "Relaxed Denim",
+    "category": "Streetwear",
+    "collection": "Off Hours",
+    "price": 228,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Regenerative cotton denim · 12 oz",
+    "fit": "Relaxed straight. Mid-rise.",
+    "care": "Wash inside out, only when needed.",
+    "description": "A lived-in straight leg in sturdy, low-impact denim that will age with you.",
+    "image": "public/designs/p10.svg",
+    "color": "Washed indigo",
+    "hex": "#4d5e6f",
+    "stock": 16,
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "public/designs/p10.svg"
+    ],
+    "collections": [
+      "Off Hours"
+    ],
+    "tags": [
+      "pants",
+      "Regenerative",
+      "Off Hours"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Washed indigo",
+        "hex": "#4d5e6f"
+      }
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "color": "Washed indigo",
+        "stock": 4
+      },
+      {
+        "size": "M",
+        "color": "Washed indigo",
+        "stock": 4
+      },
+      {
+        "size": "L",
+        "color": "Washed indigo",
+        "stock": 4
+      },
+      {
+        "size": "XL",
+        "color": "Washed indigo",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p11",
+    "name": "Silk Slip Skirt",
+    "category": "Women",
+    "collection": "Soft Structure",
+    "price": 258,
+    "salePrice": 218,
+    "rating": 0,
+    "fabric": "Peace silk · 100% mulberry silk",
+    "fit": "Bias cut, falls mid-calf.",
+    "care": "Dry clean or hand wash gently.",
+    "description": "A bias-cut silk skirt with a quiet sheen that catches the light as you move.",
+    "image": "public/designs/p11.svg",
+    "color": "Sable",
+    "hex": "#786354",
+    "stock": 7,
+    "badge": "Sale",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "public/designs/p11.svg"
+    ],
+    "collections": [
+      "Soft Structure",
+      "Night Shift"
+    ],
+    "tags": [
+      "skirt",
+      "Peace",
+      "Soft Structure"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Sable",
+        "hex": "#786354"
+      }
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "color": "Sable",
+        "stock": 2
+      },
+      {
+        "size": "S",
+        "color": "Sable",
+        "stock": 2
+      },
+      {
+        "size": "M",
+        "color": "Sable",
+        "stock": 2
+      },
+      {
+        "size": "L",
+        "color": "Sable",
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "id": "p12",
+    "name": "Everyday Hoodie",
+    "category": "Streetwear",
+    "collection": "Off Hours",
+    "price": 158,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Organic cotton loopback fleece",
+    "fit": "Roomy without excess. True to size.",
+    "care": "Wash inside out at 30°.",
+    "description": "An everyday layer with a reassuring weight and a roomy, brushed interior.",
+    "image": "public/designs/p12.svg",
+    "color": "Ash",
+    "hex": "#928d83",
+    "stock": 26,
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "public/designs/p12.svg"
+    ],
+    "collections": [
+      "Off Hours",
+      "Studio Essentials"
+    ],
+    "tags": [
+      "hoodie",
+      "Organic",
+      "Off Hours"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Ash",
+        "hex": "#928d83"
+      }
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "color": "Ash",
+        "stock": 7
+      },
+      {
+        "size": "M",
+        "color": "Ash",
+        "stock": 7
+      },
+      {
+        "size": "L",
+        "color": "Ash",
+        "stock": 6
+      },
+      {
+        "size": "XL",
+        "color": "Ash",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p13",
+    "name": "Drape Dress",
+    "category": "Formal",
+    "collection": "Soft Structure",
+    "price": 388,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Cupro · plant-based, silk-like fiber",
+    "fit": "Fluid relaxed fit. Adjustable waist tie.",
+    "care": "Cool hand wash. Steam lightly.",
+    "description": "A fluid silhouette that moves without asking for attention. Cut from breathable cupro.",
+    "image": "public/designs/p13.svg",
+    "color": "Midnight",
+    "hex": "#24252d",
+    "stock": 9,
+    "badge": "New",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "public/designs/p13.svg"
+    ],
+    "collections": [
+      "Soft Structure",
+      "Night Shift"
+    ],
+    "tags": [
+      "dress",
+      "Cupro",
+      "Soft Structure"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": true,
+    "colors": [
+      {
+        "name": "Midnight",
+        "hex": "#24252d"
+      }
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "color": "Midnight",
+        "stock": 3
+      },
+      {
+        "size": "S",
+        "color": "Midnight",
+        "stock": 2
+      },
+      {
+        "size": "M",
+        "color": "Midnight",
+        "stock": 2
+      },
+      {
+        "size": "L",
+        "color": "Midnight",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": "p14",
+    "name": "Merino Crew",
+    "category": "Men",
+    "collection": "Soft Structure",
+    "price": 198,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Extra-fine merino · Responsible Wool Standard",
+    "fit": "Regular fit, true to size.",
+    "care": "Cold hand wash, reshape damp.",
+    "description": "A fine-gauge merino crew that layers under tailoring and holds its own.",
+    "image": "public/designs/p14.svg",
+    "color": "Cedar",
+    "hex": "#71594a",
+    "stock": 15,
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "public/designs/p14.svg"
+    ],
+    "collections": [
+      "Soft Structure"
+    ],
+    "tags": [
+      "knit",
+      "Extra-fine",
+      "Soft Structure"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Cedar",
+        "hex": "#71594a"
+      }
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "color": "Cedar",
+        "stock": 4
+      },
+      {
+        "size": "M",
+        "color": "Cedar",
+        "stock": 4
+      },
+      {
+        "size": "L",
+        "color": "Cedar",
+        "stock": 4
+      },
+      {
+        "size": "XL",
+        "color": "Cedar",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "id": "p15",
+    "name": "Travel Weekender",
+    "category": "Accessories",
+    "collection": "Off Hours",
+    "price": 328,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Recycled canvas with leather trim",
+    "fit": "W 52 × H 29 × D 24 cm. Cabin friendly.",
+    "care": "Spot clean with a damp cloth.",
+    "description": "A soft-sided companion sized for two quiet days away.",
+    "image": "public/designs/p15.svg",
+    "color": "Olive",
+    "hex": "#515346",
+    "stock": 5,
+    "badge": "Low stock",
+    "sizes": [
+      "One size"
+    ],
+    "images": [
+      "public/designs/p15.svg"
+    ],
+    "collections": [
+      "Off Hours"
+    ],
+    "tags": [
+      "bag",
+      "Recycled",
+      "Off Hours"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Olive",
+        "hex": "#515346"
+      }
+    ],
+    "variants": [
+      {
+        "size": "One size",
+        "color": "Olive",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p16",
+    "name": "Linen Short",
+    "category": "Men",
+    "collection": "Off Hours",
+    "price": 138,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "European linen · softened finish",
+    "fit": "Relaxed with an elasticated back.",
+    "care": "Cool wash. Line dry.",
+    "description": "Lightweight linen with a thoughtful rise, for warm days in the city.",
+    "image": "public/designs/p16.svg",
+    "color": "Natural",
+    "hex": "#c3b69d",
+    "stock": 20,
+    "badge": "",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": [
+      "public/designs/p16.svg"
+    ],
+    "collections": [
+      "Off Hours"
+    ],
+    "tags": [
+      "shorts",
+      "European",
+      "Off Hours"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Natural",
+        "hex": "#c3b69d"
+      }
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "color": "Natural",
+        "stock": 5
+      },
+      {
+        "size": "M",
+        "color": "Natural",
+        "stock": 5
+      },
+      {
+        "size": "L",
+        "color": "Natural",
+        "stock": 5
+      },
+      {
+        "size": "XL",
+        "color": "Natural",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p17",
+    "name": "The Fold Scarf",
+    "category": "Accessories",
+    "collection": "The Quiet Form",
+    "price": 96,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Recycled cashmere blend",
+    "fit": "70 × 190 cm. Soft fringed edge.",
+    "care": "Hand wash cold or dry clean.",
+    "description": "An easy layer for the walk home, woven with rescued cashmere fibers.",
+    "image": "public/designs/p17.svg",
+    "color": "Stone",
+    "hex": "#a49a8d",
+    "stock": 13,
+    "badge": "",
+    "sizes": [
+      "One size"
+    ],
+    "images": [
+      "public/designs/p17.svg"
+    ],
+    "collections": [
+      "The Quiet Form",
+      "Studio Essentials"
+    ],
+    "tags": [
+      "scarf",
+      "Recycled",
+      "The Quiet Form"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": false,
+    "colors": [
+      {
+        "name": "Stone",
+        "hex": "#a49a8d"
+      }
+    ],
+    "variants": [
+      {
+        "size": "One size",
+        "color": "Stone",
+        "stock": 13
+      }
+    ]
+  },
+  {
+    "id": "p18",
+    "name": "Tailored Vest",
+    "category": "Formal",
+    "collection": "The Quiet Form",
+    "price": 188,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Recycled wool and viscose",
+    "fit": "Close tailored fit. Size up to layer.",
+    "care": "Dry clean only.",
+    "description": "Wear it alone or under a jacket. A refined layer with a trace of irreverence.",
+    "image": "public/designs/p18.svg",
+    "color": "Pewter",
+    "hex": "#686765",
+    "stock": 8,
+    "badge": "New",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "images": [
+      "public/designs/p18.svg"
+    ],
+    "collections": [
+      "The Quiet Form",
+      "Night Shift"
+    ],
+    "tags": [
+      "vest",
+      "Recycled",
+      "The Quiet Form"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "newArrival": true,
+    "colors": [
+      {
+        "name": "Pewter",
+        "hex": "#686765"
+      }
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "color": "Pewter",
+        "stock": 2
+      },
+      {
+        "size": "S",
+        "color": "Pewter",
+        "stock": 2
+      },
+      {
+        "size": "M",
+        "color": "Pewter",
+        "stock": 2
+      },
+      {
+        "size": "L",
+        "color": "Pewter",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": "p19",
+    "name": "Transit Bomber",
+    "category": "Men",
+    "collection": "Off Hours",
+    "price": 268,
+    "salePrice": 218,
+    "rating": 0,
+    "fabric": "Recycled nylon shell, organic cotton lining",
+    "fit": "Relaxed bomber fit. Choose your usual size.",
+    "care": "Gentle cold wash. Air dry.",
+    "description": "A softly padded bomber with a generous sleeve and clean utility pockets. Made for the last train home.",
+    "image": "public/designs/p19.svg",
+    "color": "Olive",
+    "hex": "#58624c",
+    "stock": 24,
+    "badge": "New",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "newArrival": true,
+    "images": [
+      "public/designs/p19.svg"
+    ],
+    "collections": [
+      "Off Hours"
+    ],
+    "tags": [
+      "bomber",
+      "Recycled",
+      "Off Hours"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "colors": [
+      {
+        "name": "Olive",
+        "hex": "#58624c"
+      }
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "color": "Olive",
+        "stock": 6
+      },
+      {
+        "size": "M",
+        "color": "Olive",
+        "stock": 6
+      },
+      {
+        "size": "L",
+        "color": "Olive",
+        "stock": 6
+      },
+      {
+        "size": "XL",
+        "color": "Olive",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p20",
+    "name": "Orbit Sweatshirt",
+    "category": "Streetwear",
+    "collection": "Off Hours",
+    "price": 168,
+    "salePrice": 138,
+    "rating": 0,
+    "fabric": "100% organic cotton loopback, 420 gsm",
+    "fit": "Oversized, dropped shoulder.",
+    "care": "Wash inside out at 30 degrees.",
+    "description": "Heavyweight loopback cotton in a rounded, oversized silhouette. A new daily constant.",
+    "image": "public/designs/p20.svg",
+    "color": "Cloud",
+    "hex": "#b9c4c2",
+    "stock": 30,
+    "badge": "Sale",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "newArrival": true,
+    "images": [
+      "public/designs/p20.svg"
+    ],
+    "collections": [
+      "Off Hours",
+      "Studio Essentials"
+    ],
+    "tags": [
+      "knit",
+      "100%",
+      "Off Hours"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "colors": [
+      {
+        "name": "Cloud",
+        "hex": "#b9c4c2"
+      }
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "color": "Cloud",
+        "stock": 8
+      },
+      {
+        "size": "M",
+        "color": "Cloud",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "color": "Cloud",
+        "stock": 7
+      },
+      {
+        "size": "XL",
+        "color": "Cloud",
+        "stock": 7
+      }
+    ]
+  },
+  {
+    "id": "p21",
+    "name": "Utility Cargo",
+    "category": "Streetwear",
+    "collection": "Off Hours",
+    "price": 228,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Organic cotton ripstop with a soft washed finish",
+    "fit": "Loose straight leg with adjustable waist.",
+    "care": "Cold wash. Do not tumble dry.",
+    "description": "A straight-leg cargo cut with deep utility pockets and a cinchable hem. Built to take the long route.",
+    "image": "public/designs/p21.svg",
+    "color": "Graphite",
+    "hex": "#4d5455",
+    "stock": 28,
+    "badge": "New",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "newArrival": true,
+    "images": [
+      "public/designs/p21.svg"
+    ],
+    "collections": [
+      "Off Hours"
+    ],
+    "tags": [
+      "pants",
+      "Organic",
+      "Off Hours"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "colors": [
+      {
+        "name": "Graphite",
+        "hex": "#4d5455"
+      }
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "color": "Graphite",
+        "stock": 7
+      },
+      {
+        "size": "M",
+        "color": "Graphite",
+        "stock": 7
+      },
+      {
+        "size": "L",
+        "color": "Graphite",
+        "stock": 7
+      },
+      {
+        "size": "XL",
+        "color": "Graphite",
+        "stock": 7
+      }
+    ]
+  },
+  {
+    "id": "p22",
+    "name": "Arc Crossbody",
+    "category": "Accessories",
+    "collection": "The Quiet Form",
+    "price": 188,
+    "salePrice": 158,
+    "rating": 0,
+    "fabric": "Responsibly sourced leather, cotton lining",
+    "fit": "One size. Adjustable crossbody strap.",
+    "care": "Wipe with a dry cloth. Use neutral leather balm.",
+    "description": "A curved crossbody with an adjustable strap and room for everyday essentials.",
+    "image": "public/designs/p22.svg",
+    "color": "Cognac",
+    "hex": "#885a40",
+    "stock": 18,
+    "badge": "Sale",
+    "sizes": [
+      "One size"
+    ],
+    "newArrival": true,
+    "images": [
+      "public/designs/p22.svg"
+    ],
+    "collections": [
+      "The Quiet Form",
+      "Studio Essentials"
+    ],
+    "tags": [
+      "bag",
+      "Responsibly",
+      "The Quiet Form"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "colors": [
+      {
+        "name": "Cognac",
+        "hex": "#885a40"
+      }
+    ],
+    "variants": [
+      {
+        "size": "One size",
+        "color": "Cognac",
+        "stock": 18
+      }
+    ]
+  },
+  {
+    "id": "p23",
+    "name": "Studio Wrap",
+    "category": "Accessories",
+    "collection": "Soft Structure",
+    "price": 88,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Organic cotton and recycled cashmere blend",
+    "fit": "One size. 90 x 190 cm.",
+    "care": "Cold hand wash. Dry flat.",
+    "description": "An oversized woven wrap with a soft edge, for the evenings between seasons.",
+    "image": "public/designs/p23.svg",
+    "color": "Mist",
+    "hex": "#aaa99e",
+    "stock": 22,
+    "badge": "New",
+    "sizes": [
+      "One size"
+    ],
+    "newArrival": true,
+    "images": [
+      "public/designs/p23.svg"
+    ],
+    "collections": [
+      "Soft Structure",
+      "Studio Essentials"
+    ],
+    "tags": [
+      "scarf",
+      "Organic",
+      "Soft Structure"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "colors": [
+      {
+        "name": "Mist",
+        "hex": "#aaa99e"
+      }
+    ],
+    "variants": [
+      {
+        "size": "One size",
+        "color": "Mist",
+        "stock": 22
+      }
+    ]
+  },
+  {
+    "id": "p24",
+    "name": "Evening Poplin",
+    "category": "Formal",
+    "collection": "The Quiet Form",
+    "price": 188,
+    "salePrice": null,
+    "rating": 0,
+    "fabric": "Long-staple organic cotton poplin",
+    "fit": "Regular tailored fit. True to size.",
+    "care": "Machine wash cold. Warm iron.",
+    "description": "A precise poplin shirt with a sculptural cuff and concealed placket. Quiet confidence after dark.",
+    "image": "public/designs/p24.svg",
+    "color": "Chalk",
+    "hex": "#e1e1d5",
+    "stock": 26,
+    "badge": "New",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "newArrival": true,
+    "images": [
+      "public/designs/p24.svg"
+    ],
+    "collections": [
+      "The Quiet Form",
+      "Night Shift"
+    ],
+    "tags": [
+      "shirt",
+      "Long-staple",
+      "The Quiet Form"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "colors": [
+      {
+        "name": "Chalk",
+        "hex": "#e1e1d5"
+      }
+    ],
+    "variants": [
+      {
+        "size": "S",
+        "color": "Chalk",
+        "stock": 7
+      },
+      {
+        "size": "M",
+        "color": "Chalk",
+        "stock": 7
+      },
+      {
+        "size": "L",
+        "color": "Chalk",
+        "stock": 6
+      },
+      {
+        "size": "XL",
+        "color": "Chalk",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p25",
+    "name": "Contour Trouser",
+    "category": "Formal",
+    "collection": "The Quiet Form",
+    "price": 258,
+    "salePrice": 218,
+    "rating": 0,
+    "fabric": "Recycled wool and TENCEL lyocell blend",
+    "fit": "Mid-rise. Relaxed through the thigh.",
+    "care": "Dry clean. Steam between wears.",
+    "description": "A softly tapered tailored trouser with a shaped waistband and a clean pressed crease.",
+    "image": "public/designs/p25.svg",
+    "color": "Slate",
+    "hex": "#596365",
+    "stock": 24,
+    "badge": "Sale",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "newArrival": true,
+    "images": [
+      "public/designs/p25.svg"
+    ],
+    "collections": [
+      "The Quiet Form",
+      "Night Shift"
+    ],
+    "tags": [
+      "pants",
+      "Recycled",
+      "The Quiet Form"
+    ],
+    "status": "published",
+    "createdAt": "2026-01-01T00:00:00Z",
+    "featured": false,
+    "colors": [
+      {
+        "name": "Slate",
+        "hex": "#596365"
+      }
+    ],
+    "variants": [
+      {
+        "size": "XS",
+        "color": "Slate",
+        "stock": 5
+      },
+      {
+        "size": "S",
+        "color": "Slate",
+        "stock": 5
+      },
+      {
+        "size": "M",
+        "color": "Slate",
+        "stock": 5
+      },
+      {
+        "size": "L",
+        "color": "Slate",
+        "stock": 5
+      },
+      {
+        "size": "XL",
+        "color": "Slate",
+        "stock": 4
+      }
+    ]
+  }
+]
